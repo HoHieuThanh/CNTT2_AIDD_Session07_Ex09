@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Kết quả kiểm thử giới hạn thời lượng theo phòng</title>
+  <desc id="desc">Tóm tắt kiểm tra spec cũ, spec mới, đổi lịch, lịch lịch sử và build cho ex09.</desc>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #1f2937; }
+      .muted { fill: #667085; }
+      .small { font-size: 16px; }
+      .body { font-size: 18px; }
+      .heading { font-size: 26px; font-weight: 700; }
+      .title { font-size: 34px; font-weight: 700; }
+      .pass { fill: #027a48; font-weight: 700; }
+      .fail { fill: #b42318; font-weight: 700; }
+      .pill { font-size: 15px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1200" height="820" fill="#f4f6f8"/>
+  <rect x="48" y="42" width="1104" height="736" rx="24" fill="#ffffff" stroke="#e4e7ec"/>
+  <rect x="48" y="42" width="1104" height="12" rx="6" fill="#b3121b"/>
+  <text x="88" y="112" class="title">Ex09 · Giới hạn thời lượng theo phòng</text>
+  <text x="88" y="148" class="body muted">Bằng chứng xác minh sau khi cập nhật spec và server</text>
+
+  <rect x="88" y="182" width="1024" height="46" rx="10" fill="#f2f4f7"/>
+  <text x="108" y="212" class="heading">Kiểm tra theo spec cũ</text>
+  <text x="1050" y="210" text-anchor="end" class="small muted">API · DB clone</text>
+  <text x="112" y="270" class="body">Đặt mới 120 phút / 121 phút</text>
+  <text x="760" y="270" class="body">201 nhận · 400 từ chối</text>
+  <text x="1060" y="270" text-anchor="end" class="pass body">ĐẠT</text>
+  <text x="112" y="310" class="body">Đặt mới 15 phút / 14 phút</text>
+  <text x="760" y="310" class="body">201 nhận · 400 từ chối</text>
+  <text x="1060" y="310" text-anchor="end" class="pass body">ĐẠT</text>
+  <text x="112" y="350" class="body">Đổi lịch thành 4 giờ</text>
+  <text x="760" y="350" class="body">200 · lịch cũ bị thay</text>
+  <text x="1060" y="350" text-anchor="end" class="fail body">TRƯỢT</text>
+
+  <rect x="88" y="382" width="1024" height="46" rx="10" fill="#f2f4f7"/>
+  <text x="108" y="412" class="heading">Kiểm tra theo spec mới</text>
+  <text x="1050" y="410" text-anchor="end" class="small muted">API + giao diện</text>
+  <text x="112" y="470" class="body">Phòng Mai · đặt mới 4 giờ</text>
+  <text x="760" y="470" class="body">Đã đặt phòng · lịch hiển thị 09:00–13:00</text>
+  <text x="1060" y="470" text-anchor="end" class="pass body">ĐẠT</text>
+  <text x="112" y="510" class="body">Phòng Mai · 4 giờ 1 phút</text>
+  <text x="760" y="510" class="body">400 · tối đa 4 giờ</text>
+  <text x="1060" y="510" text-anchor="end" class="pass body">ĐẠT</text>
+  <text x="112" y="550" class="body">Phòng Sen · đổi thành 2 giờ 1 phút</text>
+  <text x="760" y="550" class="body">400 · lịch gốc vẫn 09:00–10:00</text>
+  <text x="1060" y="550" text-anchor="end" class="pass body">ĐẠT</text>
+  <text x="112" y="590" class="body">Lịch Mai lịch sử 5 giờ</text>
+  <text x="760" y="590" class="body">Giữ nguyên; đổi giờ vượt mức bị từ chối</text>
+  <text x="1060" y="590" text-anchor="end" class="pass body">ĐẠT</text>
+
+  <rect x="88" y="628" width="1024" height="1" fill="#e4e7ec"/>
+  <text x="112" y="674" class="body">Build production</text>
+  <text x="760" y="674" class="body">`npm run build` · 31 modules</text>
+  <text x="1060" y="674" text-anchor="end" class="pass body">ĐẠT</text>
+  <text x="112" y="728" class="small muted">Các ca API chạy trên bản sao cơ sở dữ liệu; giao diện được kiểm sau khi khởi động lại API local.</text>
+</svg>
